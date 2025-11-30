@@ -5,7 +5,7 @@ It helps users add expenses, organize them by categories, and view category-wise
 
 🔗 Live Demo
 
-👉 Live App: expense-flow-ten.vercel.app
+👉 [Live App](https://expense-flow-ten.vercel.app/)
 
 🚀 Features
 
